@@ -283,7 +283,7 @@ summary {
     color: var(--korostus);
 }
 
-.toive-asettelu {
+.form-asettelu {
     display: grid;
     grid-template-columns: 1fr;
     gap: 30px;
@@ -372,7 +372,7 @@ address {
         grid-template-columns: 1fr;
     }
 
-    .toive-asettelu {
+    .form-asettelu {
         grid-template-columns: 1fr;
     }
 }

@@ -25,7 +25,41 @@
     </header>
 
     <main class="sisalto">
-        <p>placeholder</p>
+        <div class="form-asettelu">
+            <section>
+                    <h1>Varaa pöytä</h1>
+                    <p>Täytä lomake, niin saat vahvistuksen sähköpostiisi. Kaikki kentät ovat pakollisia.</p>
+                    <form id="formi">
+                        <div class="kentta">
+                            <label for="nimi">Nimi</label>
+                            <input id="nimi" name="nimi" type="text"
+                                required pattern=".{3,}" title="Nimessä on oltava vähintään 3 merkkiä.">
+                        </div>
+                        <div class="kentta">
+                            <label for="email">Sähköpostiosoite (Esimerkiksi etunimi@esimerkki.fi)</label>
+                            <input id="email" name="email" type="email" autocomplete="email" required>
+                        </div>
+                        <div class="kentta">
+                            <label for="henkilo">Henkilömäärä</label>
+                            <select id="henkilo" name="henkilo" required>
+                                <option value="">Valitse henkilömäärä</option>
+                                <option>1</option>
+                                <option>2</option>
+                                <option>3</option>
+                                <option>4</option>
+                                <option>5</option>
+                                <option>6</option>
+                                <option>7</option>
+                                <option>8</option>
+                            </select>
+                        </div>
+                        <div class="kentta">
+                            <label for="pvm">Päivämäärä</label>
+                            <input id="pvm" name="pvm" type="date" required>
+                        </div>
+                        <button class="painike" type="submit">Lähetä varauspyyntö</button>
+                    </form>
+            </section>
     </main>
 
     <footer class="sivun-alaosa">
