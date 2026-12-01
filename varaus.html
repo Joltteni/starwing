@@ -74,7 +74,9 @@
 </html>
 <script>
     //ottaa piilotuksen pois lähettämisen onnistumisviestistä
-    const formi = document.getElementById("formi"); const viesti = document.getElementById("onnistumisviesti"); formi.addEventListener("submit", function (e) {
+    const formi = document.getElementById("formi"); 
+    const viesti = document.getElementById("onnistumisviesti"); 
+    formi.addEventListener("submit", function (e) {
         e.preventDefault();
         viesti.hidden = false;
         formi.reset();
